@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📚 BookLoop — Second-Hand Books Buy & Sell
 
 A modern, full-stack marketplace where readers buy and sell pre-loved books.
@@ -147,3 +148,7 @@ users ─< book_requests >─ books   (buyer + seller FKs)
 ```
 
 Built with care for book lovers. 📖
+=======
+# BookLoop
+Second-hand books marketplace developed using React, Django REST Framework, and MySQL with buy/sell features and secure authentication.
+>>>>>>> 0de1e1f541f2fc7ab8ae23f6f8d21c530df4e4f6
